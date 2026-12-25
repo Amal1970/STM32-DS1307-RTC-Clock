@@ -2,7 +2,8 @@
 
 A bare-metal embedded C project built from scratch (no HAL/LL libraries) on the **STM32F407G-DISC1** microcontroller. It interfaces with a **DS1307 I2C Real-Time Clock** and a **16x2 HD44780 Character LCD** in 4-bit parallel mode, driven by a 1 Hz **ARM Cortex-M4 SysTick** interrupt.
 
-![Hardware Setup](image.jpeg)
+![Hardware Setup](docs/image.jpeg)
+
 
 ---
 
